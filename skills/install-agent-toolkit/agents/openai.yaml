@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instalar herramientas para agentes"
+  short_description: "Instala y verifica EGM, Astryx y Modern Web Guidance"
+  default_prompt: "Usa $install-agent-toolkit para instalar y verificar estas herramientas en los editores que te indique."
