@@ -33,7 +33,7 @@ npx skills add amelieelibh/agent-skills
 | **Explicadores y Visuales** | `interactive-explainer`, `diagram-design` | Tutoriales HTML5/SVG animados offline con 3 lentes, Web Audio SFX, Modo Video (ElevenLabs / Web Speech) y diagramas de arquitectura. |
 | **Web Moderna (Curada)** | `modern-web-guidance`, `chrome-extensions` | **100 % offline y sin telemetría**: corpus local completo, `watchdog/` eliminado, `ClearcutLogger` neutralizado y ejecución directa vía `node modern-web.mjs` (sin descargas `npx @latest`). |
 | **Diseño UI** | `astryx`, `interface-design` | Sistema de diseño Astryx + diseño de dashboards, paneles y apps interactivas. |
-| **Flujo e Ingeniería** | `brainstorming`, `install-agent-toolkit` | Exploración de diseño/requisitos antes de codificar e instalador multi-editor del toolkit. |
+| **Flujo e Ingeniería** | `brainstorming`, `install-agent-toolkit`, `strip-skill-telemetry` | Exploración de diseño/requisitos, instalador multi-editor y procedimiento para auditar y curar de telemetría cualquier skill o plugin. |
 | **Anti Over-Engineering** | `ponytail`, `ponytail-review`, `ponytail-audit`, `ponytail-debt`, `ponytail-help` | YAGNI, auditorías de bloat y deuda técnica simplificada. |
 | **Cloudflare Stack** | `cloudflare`, `workers-best-practices`, `wrangler`, `durable-objects`, `nextjs-on-cloudflare` | Workers, Wrangler, Durable Objects y Next.js en Cloudflare. |
 
